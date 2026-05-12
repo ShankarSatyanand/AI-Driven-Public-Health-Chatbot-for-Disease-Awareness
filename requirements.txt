@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+twilio
+google-cloud-firestore
+torch
+transformers
+deep-translator
+ics
+python-dateutil

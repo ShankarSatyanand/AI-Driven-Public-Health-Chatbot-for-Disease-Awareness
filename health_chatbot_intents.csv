@@ -1,0 +1,698 @@
+intent,text
+greeting,Hello
+greeting,Hi there
+greeting,Good morning
+greeting,Good evening
+greeting,Namaskar
+greeting,Hey bot
+greeting,Hi healthcare assistant
+greeting,Good day can I ask questions?
+greeting,Hello health chatbot
+greeting,Are you available?
+greeting,Hi how are you?
+greeting,Hello doctor
+greeting,Hi healthcare expert
+greeting,Namaste
+greeting,Hello can you help?
+greeting,Good afternoon
+greeting,Hello kindly assist me
+greeting,Hi please answer my query
+greeting,Hello I want health guidance
+greeting,Hi I need some health information
+greeting,Good day
+greeting,Good night chatbot
+greeting,Hi my friend
+greeting,Are you there?
+greeting,Hey I need help
+greeting,Hello assistant
+greeting,Hi there how are you?
+greeting,Good to see you bot
+greeting,Hello anyone there?
+greeting,Hey chatbot
+greeting,Hi I want to ask a health query
+greeting,Good afternoon healthcare assistant
+greeting,Hi AI bot
+greeting,Hi kindly guide me
+greeting,Hello AI assistant
+greeting,Good day health assistant
+greeting,Hi are you ready to answer?
+greeting,Hello my helper
+greeting,Namaste chatbot
+greeting,Good morning healthcare bot
+greeting,Hello  I need some guidance
+greeting,Hi there AI
+greeting,Hello there
+greeting,Hey can you guide me?
+greeting,Hello I need assistance
+greeting,Good evening AI
+greeting,Hi AI chatbot
+greeting,Hi there healthcare bot
+greeting,Hello doctor bot
+greeting,Good morning my assistant
+greeting,Hello please help me
+greeting,Hi what’s up?
+greeting,Hey there healthcare bot
+greeting,Hello friend
+greeting,Hi can we chat?
+greeting,Good morning AI
+greeting,Hello how can I ask questions?
+greeting,Hi are you online?
+greeting,Hello health assistant here?
+greeting,Hey can you help me today?
+greeting,Hi looking for health advice
+greeting,Hello I need guidance
+greeting,Good afternoon AI
+greeting,Hi health bot available?
+greeting,Hello there can you assist?
+greeting,Hey I have a question
+greeting,Hi let’s chat
+greeting,Hello are you free?
+greeting,Good evening assistant
+greeting,Hi there need advice
+greeting,Hello can we start?
+greeting,Hey I want to ask something
+greeting,Hi AI ready to assist?
+greeting,Hello looking for help
+greeting,Hi guide me please
+greeting,Good morning chatbot
+greeting,Hello let’s begin
+greeting,Hi can you tell me health tips?
+greeting,Hey want to ask about diseases
+greeting,Hi are you my health assistant?
+greeting,Hello can you provide guidance?
+greeting,Hi chatbot ready?
+greeting,Hey there need help
+greeting,Hello can I consult you?
+greeting,Hi AI assistant are you ready?
+greeting,Hello I have questions
+greeting,Good evening bot
+greeting,Hi want some advice
+greeting,Hey AI can you assist me?
+greeting,Hello need some guidance
+greeting,Hi there can you answer?
+greeting,Hello health chatbot ready?
+greeting,Hi can we discuss health?
+greeting,Hey I need advice
+greeting,Hello kindly answer my questions
+greeting,Hi I need some help
+greeting,Good afternoon chatbot
+greeting,Hello are you available to assist?
+greeting,Hi AI can you guide me?
+greeting,Hey health bot online?
+greeting,Hello can we talk?
+greeting,Hi let’s start health query
+greeting,Good morning friend
+greeting,Hello I want to chat
+greeting,Hi there need guidance
+greeting,Hey bot ready to help?
+greeting,Hello how can I reach you?
+greeting,Hi health questions for you
+greeting,Hello AI can you guide me?
+greeting,Hi good to see you
+greeting,Hey want to ask health-related questions
+greeting,Hello need your assistance today
+greeting,Hi AI bot are you ready to help?
+symptom_query,What are the symptoms of malaria?
+symptom_query,Can you list symptoms of dengue?
+symptom_query,What are the signs of cholera?
+symptom_query,How does COVID-19 usually show symptoms?
+symptom_query,Symptoms of typhoid?
+symptom_query,What are the common symptoms of measles?
+symptom_query,How to know if someone has swine flu symptoms?
+symptom_query,Can you tell me the signs of tuberculosis?
+symptom_query,What are the symptoms of Japanese encephalitis?
+symptom_query,What does hepatitis A infection feel like?
+symptom_query,Please share symptoms of hepatitis B
+symptom_query,How do I identify symptoms of hepatitis E?
+symptom_query,What are the symptoms of Zika virus?
+symptom_query,Describe the symptoms of chikungunya
+symptom_query,How to recognize avian influenza?
+symptom_query,What are the warning signs of leptospirosis?
+symptom_query,What are the symptoms of kala-azar?
+symptom_query,Can you list symptoms of rabies?
+symptom_query,What are the symptoms of diarrhea caused by cholera?
+symptom_query,How can I know if I have measles?
+symptom_query,What does chickenpox look like?
+symptom_query,Can you describe dengue fever symptoms?
+symptom_query,How do people feel when they have Zika?
+symptom_query,What are the symptoms of polio?
+symptom_query,Signs of jaundice due to hepatitis?
+symptom_query,What are early signs of tuberculosis?
+symptom_query,What are symptoms of common cold?
+symptom_query,How do I know if I caught swine flu?
+symptom_query,Please tell me the symptoms of mumps
+symptom_query,What are symptoms of stomach flu?
+symptom_query,How to recognize a cholera infection?
+symptom_query,What are symptoms of viral fever?
+symptom_query,What signs show in typhoid?
+symptom_query,What are the symptoms of rabies in humans?
+symptom_query,How does malaria show in body?
+symptom_query,What are early symptoms of chikungunya?
+symptom_query,Can you tell me what symptoms measles cause?
+symptom_query,How can I recognize dengue in early stage?
+symptom_query,Symptoms of Japanese encephalitis in children?
+symptom_query,What are the signs of mumps?
+symptom_query,What does Zika infection look like?
+symptom_query,Can you list COVID-19 symptoms?
+symptom_query,What are the typical signs of bird flu?
+symptom_query,What are signs of diarrhea infection?
+symptom_query,How to identify hepatitis A?
+symptom_query,What are the visible signs of chickenpox?
+symptom_query,What are the symptoms of tetanus?
+symptom_query,What are signs of diphtheria?
+symptom_query,How does cholera affect the body?
+symptom_query,What are the symptoms of yellow fever?
+symptom_query,How to know if someone has dengue?
+symptom_query,What symptoms show in typhoid patients?
+symptom_query,How does malaria fever feel?
+symptom_query,What are early signs of swine flu?
+symptom_query,Can you tell me symptoms of hepatitis B?
+symptom_query,How to identify measles in children?
+symptom_query,What are the signs of chickenpox in kids?
+symptom_query,How to detect jaundice early?
+symptom_query,What are symptoms of polio in infants?
+symptom_query,How does chikungunya start in adults?
+symptom_query,What symptoms indicate rabies infection?
+symptom_query,Can you explain viral fever symptoms?
+symptom_query,How to know if it’s tuberculosis?
+symptom_query,What are early symptoms of COVID-19?
+symptom_query,Signs of Japanese encephalitis infection?
+symptom_query,How does avian influenza affect humans?
+symptom_query,What are warning signs of leptospirosis?
+symptom_query,How to detect kala-azar early?
+symptom_query,What are the symptoms of mumps?
+symptom_query,Signs of Zika virus in pregnancy?
+symptom_query,How to recognize bird flu early?
+symptom_query,What are common cold symptoms in children?
+symptom_query,How does cholera manifest in adults?
+symptom_query,Symptoms of typhoid in teenagers?
+symptom_query,What are dengue warning signs?
+symptom_query,How can one identify malaria quickly?
+symptom_query,What are the initial signs of hepatitis E?
+symptom_query,Symptoms of hepatitis A in adults?
+symptom_query,How do mumps appear in school children?
+symptom_query,Signs of rabies after dog bite?
+symptom_query,What are the COVID-19 early symptoms in India?
+symptom_query,How to know if there is chikungunya infection?
+symptom_query,Symptoms of Japanese encephalitis in rural areas?
+symptom_query,What are signs of Zika virus outbreak?
+symptom_query,How to detect swine flu early in Delhi?
+symptom_query,What are symptoms of yellow fever in India?
+symptom_query,How to identify measles outbreak in schools?
+symptom_query,What symptoms should I watch for dengue?
+symptom_query,Signs of hepatitis B in adults?
+symptom_query,What are typical signs of polio?
+symptom_query,How to know if malaria is severe?
+symptom_query,Symptoms of cholera in rainy season?
+symptom_query,What are initial signs of tetanus?
+symptom_query,How to detect diphtheria in children?
+symptom_query,Symptoms of viral fever in monsoon?
+symptom_query,What are warning signs for hepatitis infection?
+symptom_query,How to spot early mumps infection?
+symptom_query,Signs of measles in infants?
+symptom_query,Symptoms of chikungunya in adults?
+symptom_query,How to recognize dengue in rural India?
+symptom_query,What are symptoms of bird flu in poultry handlers?
+symptom_query,Signs of rabies before vaccination?
+symptom_query,Symptoms of kala-azar in endemic areas?
+symptom_query,How to identify Japanese encephalitis in children?
+symptom_query,Symptoms of Zika virus in pregnant women?
+symptom_query,What are early COVID-19 symptoms in India?
+symptom_query,How to recognize swine flu signs?
+prevention_query,How can I prevent malaria?
+prevention_query,What steps to take to avoid dengue?
+prevention_query,How to stay safe from cholera?
+prevention_query,How to protect myself from typhoid?
+prevention_query,What can be done to prevent swine flu?
+prevention_query,How to reduce risk of tuberculosis?
+prevention_query,What can I do to prevent hepatitis A?
+prevention_query,How to avoid hepatitis B?
+prevention_query,How to stop spread of hepatitis E?
+prevention_query,How do we protect against chikungunya?
+prevention_query,How can Zika virus be prevented?
+prevention_query,What are preventive measures for measles?
+prevention_query,What should we do to prevent mumps?
+prevention_query,How do I avoid kala-azar?
+prevention_query,How can bird flu be prevented?
+prevention_query,How to keep safe from rabies?
+prevention_query,How to prevent Japanese encephalitis?
+prevention_query,How to avoid leptospirosis during rains?
+prevention_query,What can I do to prevent polio?
+prevention_query,How to avoid food poisoning in monsoon?
+prevention_query,Steps to prevent cholera spread?
+prevention_query,How to stop malaria during monsoon?
+prevention_query,What is the way to prevent COVID-19?
+prevention_query,What can I do to protect against diarrhea?
+prevention_query,How do I stop flu infections?
+prevention_query,How to reduce viral fever chances?
+prevention_query,What are methods to avoid hepatitis?
+prevention_query,How to protect children from measles?
+prevention_query,How can dengue be stopped?
+prevention_query,Steps to avoid typhoid infection?
+prevention_query,How to prevent chickenpox spread?
+prevention_query,What are safe practices to prevent polio?
+prevention_query,How to avoid cholera due to dirty water?
+prevention_query,How to keep away from leptospirosis?
+prevention_query,How to avoid mosquito diseases like malaria?
+prevention_query,What do I do to prevent chikungunya?
+prevention_query,How to prevent rabies after dog bite?
+prevention_query,How can jaundice be prevented?
+prevention_query,What to do to avoid flu in winter?
+prevention_query,How to protect against tetanus?
+prevention_query,Steps to prevent diarrhea in rural areas?
+prevention_query,How can hepatitis spread be stopped?
+prevention_query,How to protect people from avian influenza?
+prevention_query,What steps help avoid swine flu?
+prevention_query,How to avoid COVID-19 at home?
+prevention_query,What practices prevent typhoid?
+prevention_query,How to reduce mosquito disease risk?
+prevention_query,What precautions avoid measles?
+prevention_query,What is the way to prevent mumps?
+prevention_query,How to prevent foodborne diseases in India?
+prevention_query,Steps to avoid leptospirosis in monsoon?
+prevention_query,How can I prevent Kala-azar in rural areas?
+prevention_query,How to stop spread of dengue in Delhi?
+prevention_query,Methods to avoid cholera in villages?
+prevention_query,How to prevent polio in children?
+prevention_query,What precautions reduce tuberculosis risk?
+prevention_query,How to avoid hepatitis infection in adults?
+prevention_query,Preventive measures for Zika virus in India?
+prevention_query,How can chikungunya be avoided?
+prevention_query,Steps to prevent Japanese encephalitis in children?
+prevention_query,How to prevent swine flu during festivals?
+prevention_query,How can I reduce malaria risk in monsoon?
+prevention_query,How to protect from bird flu in poultry farms?
+prevention_query,What actions prevent typhoid in summer?
+prevention_query,How to avoid dengue in urban areas?
+prevention_query,Steps to prevent viral fever outbreak?
+prevention_query,How to reduce risk of hepatitis B in India?
+prevention_query,How to protect children from chickenpox?
+prevention_query,Methods to prevent cholera in rural India?
+prevention_query,How can malaria be avoided during rainy season?
+prevention_query,Steps to prevent leptospirosis in Mumbai?
+prevention_query,How to prevent rabies after stray dog bites?
+prevention_query,Precautions to avoid mumps infection?
+prevention_query,How to reduce risk of COVID-19 indoors?
+prevention_query,What should I do to prevent flu in Delhi?
+prevention_query,How to prevent polio in infants?
+prevention_query,Steps to avoid hepatitis C infection?
+prevention_query,How to protect from Zika virus in pregnancy?
+prevention_query,Measures to prevent dengue in schools?
+prevention_query,How to stop cholera spread in communities?
+prevention_query,Ways to prevent typhoid in India?
+prevention_query,How can I avoid viral fever during monsoon?
+prevention_query,Preventive actions against Japanese encephalitis?
+prevention_query,How to prevent swine flu in office spaces?
+prevention_query,Methods to reduce malaria cases in villages?
+prevention_query,How to avoid bird flu for poultry workers?
+prevention_query,What steps protect children from measles?
+prevention_query,How to stop cholera outbreaks in slums?
+prevention_query,Measures to prevent rabies after dog bite?
+prevention_query,How to avoid Kala-azar in endemic areas?
+prevention_query,Precautions to prevent chikungunya in Mumbai?
+prevention_query,How to protect against Zika virus in India?
+prevention_query,How to prevent COVID-19 during travel?
+prevention_query,Steps to avoid polio infection in rural areas?
+prevention_query,How to reduce tuberculosis risk in India?
+prevention_query,Ways to prevent hepatitis in children?
+prevention_query,How can dengue transmission be stopped?
+prevention_query,How to prevent leptospirosis in flooded areas?
+prevention_query,Measures to avoid Japanese encephalitis in villages?
+prevention_query,How to prevent swine flu in schools?
+prevention_query,Precautions to avoid malaria during monsoon?
+prevention_query,How to reduce risk of viral fever in children?
+prevention_query,Steps to prevent hepatitis E infection?
+prevention_query,How to protect people from cholera during rains?
+prevention_query,Preventive practices against chickenpox?
+prevention_query,How to prevent measles in schools?
+prevention_query,What measures prevent rabies in India?
+prevention_query,How to stop typhoid spread during festivals?
+prevention_query,Precautions for avoiding Zika virus outbreak?
+prevention_query,How to reduce risk of chikungunya in India?
+prevention_query,How to prevent COVID-19 in crowded places?
+prevention_query,Steps to protect from malaria in rural India?
+prevention_query,How to avoid bird flu outbreaks in poultry?
+prevention_query,Methods to prevent leptospirosis infections?
+prevention_query,How to prevent polio spread in children?
+prevention_query,Measures to avoid viral fever in monsoon?
+prevention_query,How to protect adults from hepatitis infection?
+prevention_query,Precautions to prevent dengue during rainy season?
+prevention_query,Steps to prevent cholera in urban slums?
+prevention_query,How to reduce risk of swine flu in Delhi?
+prevention_query,Methods to prevent measles in infants?
+prevention_query,How to avoid malaria in endemic zones?
+prevention_query,How to prevent Zika virus in pregnancy?
+prevention_query,Steps to prevent chikungunya during outbreak?
+prevention_query,How to reduce risk of Japanese encephalitis in India?
+prevention_query,Precautions to prevent typhoid in children?
+prevention_query,How to protect people from bird flu spread?
+prevention_query,Ways to avoid rabies after animal bite?
+prevention_query,How to prevent cholera during floods?
+prevention_query,Methods to prevent hepatitis B in newborns?
+prevention_query,How to avoid viral fever during school season?
+prevention_query,Steps to prevent mumps outbreak in India?
+prevention_query,How can I reduce risk of polio in rural children?
+prevention_query,Measures to prevent dengue spread in India?
+prevention_query,How to protect from swine flu in festivals?
+vaccination_query,What is the schedule for polio vaccination?
+vaccination_query,When should measles vaccine be taken?
+vaccination_query,What is the timing for BCG vaccine?
+vaccination_query,Please tell me vaccination schedule for hepatitis A
+vaccination_query,When to take hepatitis B vaccine?
+vaccination_query,What is the recommended vaccination plan for typhoid?
+vaccination_query,When is rotavirus vaccine given?
+vaccination_query,What age should child get mumps vaccine?
+vaccination_query,Please give vaccination schedule for rubella
+vaccination_query,What is the COVID-19 vaccine booster schedule?
+vaccination_query,When should yellow fever vaccine be taken?
+vaccination_query,What is the routine immunization chart for children?
+vaccination_query,When is influenza vaccine recommended?
+vaccination_query,Schedule for HPV vaccine in India?
+vaccination_query,When should cholera vaccine be taken?
+vaccination_query,What vaccines are needed for newborns?
+vaccination_query,Can you give vaccination plan for adolescents?
+vaccination_query,What is schedule for tetanus vaccine?
+vaccination_query,When should typhoid vaccine be given?
+vaccination_query,What are vaccines required in pregnancy?
+vaccination_query,What is schedule for chickenpox vaccine?
+vaccination_query,When to give rabies vaccine after dog bite?
+vaccination_query,What is the hepatitis B vaccination timeline?
+vaccination_query,When should JE vaccine be given?
+vaccination_query,What is the vaccination schedule for cholera?
+vaccination_query,At what age child gets measles vaccine?
+vaccination_query,What is routine vaccination for rural children?
+vaccination_query,When should mumps vaccine be given?
+vaccination_query,What is vaccination plan for diphtheria?
+vaccination_query,Schedule for whooping cough vaccine?
+vaccination_query,When should BCG vaccine be given to infants?
+vaccination_query,At what age child gets polio drops?
+vaccination_query,What is vaccination for swine flu?
+vaccination_query,Please share vaccination for Japanese encephalitis
+vaccination_query,What is COVID-19 vaccine schedule for adults?
+vaccination_query,At what age HPV vaccine is recommended?
+vaccination_query,What vaccines are mandatory in India?
+vaccination_query,What is rubella vaccination plan?
+vaccination_query,When should tetanus vaccine be repeated?
+vaccination_query,At what age yellow fever vaccine is needed?
+vaccination_query,When is cholera vaccine required?
+vaccination_query,What is immunization schedule for malaria vaccine?
+vaccination_query,When to take typhoid booster dose?
+vaccination_query,At what age child should take BCG?
+vaccination_query,When to give rotavirus vaccine dose?
+vaccination_query,What is vaccination schedule for rabies?
+vaccination_query,How many doses of polio vaccine needed in India?
+vaccination_query,What is booster schedule for tetanus?
+vaccination_query,When is measles-mumps-rubella vaccine given?
+vaccination_query,How often should influenza vaccine be taken?
+vaccination_query,At what age is hepatitis B vaccine administered?
+vaccination_query,When to give chickenpox vaccine to children?
+vaccination_query,What is schedule for rotavirus booster?
+vaccination_query,When should yellow fever booster be given?
+vaccination_query,Vaccination plan for newborns in India?
+vaccination_query,At what age should children get measles booster?
+vaccination_query,What is COVID-19 vaccination plan for seniors?
+vaccination_query,How to schedule hepatitis A vaccine in India?
+vaccination_query,When to administer JE booster dose?
+vaccination_query,What is vaccination timeline for tetanus?
+vaccination_query,At what age should HPV dose be given?
+vaccination_query,Schedule for polio drops in infants?
+vaccination_query,When should rubella booster be taken?
+vaccination_query,What vaccines are required for school entry?
+vaccination_query,How to plan vaccination for teenagers in India?
+vaccination_query,At what age should children receive mumps booster?
+vaccination_query,What is COVID-19 vaccine schedule for children?
+vaccination_query,When is influenza booster recommended?
+vaccination_query,How many doses of BCG are needed?
+vaccination_query,When to administer typhoid booster in India?
+vaccination_query,What is hepatitis B vaccination plan for adults?
+vaccination_query,Schedule for rabies pre-exposure vaccination?
+vaccination_query,When should cholera booster be taken?
+vaccination_query,Vaccination plan for pregnant women in India?
+vaccination_query,At what age is MMR given in India?
+vaccination_query,How to schedule polio vaccine for newborns?
+vaccination_query,When should COVID-19 booster dose be given?
+vaccination_query,What is the vaccination plan for adolescents?
+vaccination_query,How often should tetanus booster be taken?
+vaccination_query,Schedule for rotavirus immunization in infants?
+vaccination_query,When to administer chickenpox booster dose?
+vaccination_query,At what age is yellow fever vaccine given in India?
+vaccination_query,What is rubella vaccination schedule for girls?
+vaccination_query,When should measles booster be taken?
+vaccination_query,What is influenza vaccination plan for elderly?
+vaccination_query,How many doses of hepatitis A are required?
+vaccination_query,Schedule for BCG revaccination in children?
+vaccination_query,When to give typhoid vaccine to toddlers?
+vaccination_query,At what age is Japanese encephalitis vaccine given?
+vaccination_query,What is vaccination schedule for rural areas in India?
+vaccination_query,When should rabies booster be taken after exposure?
+vaccination_query,Vaccination plan for high-risk groups in India?
+vaccination_query,How to plan COVID-19 vaccination for adults?
+vaccination_query,When to give HPV vaccine booster dose?
+vaccination_query,Schedule for polio vaccination in school children?
+vaccination_query,What is the vaccination timeline for newborns?
+vaccination_query,When to give hepatitis B booster dose?
+vaccination_query,At what age should children get rotavirus vaccine?
+vaccination_query,What is routine immunization schedule in India?
+vaccination_query,When to administer tetanus vaccine after injury?
+vaccination_query,How to schedule vaccination for infants under 1 year?
+vaccination_query,When should chickenpox vaccine be repeated?
+vaccination_query,At what age should measles-mumps-rubella booster be given?
+vaccination_query,Vaccination schedule for healthcare workers in India?
+vaccination_query,What is recommended COVID-19 vaccination for pregnant women?
+vaccination_query,When to give booster doses for polio in India?
+vaccination_query,Schedule for influenza vaccine in children?
+vaccination_query,How to plan vaccination for school-going children?
+vaccination_query,What is timeline for hepatitis A and B vaccines?
+vaccination_query,When to administer Japanese encephalitis booster?
+vaccination_query,What is rubella vaccination plan for boys and girls?
+vaccination_query,Schedule for tetanus and diphtheria booster doses?
+vaccination_query,When to take COVID-19 vaccine second dose in India?
+vaccination_query,Vaccination plan for infants in urban India?
+vaccination_query,When to give polio booster in children aged 5?
+vaccination_query,What is the vaccination schedule for travelers to endemic regions?
+outbreak_alert,Are there dengue outbreaks in Delhi?
+outbreak_alert,Is malaria outbreak happening in Assam?
+outbreak_alert,How many swine flu cases in Maharashtra this month?
+outbreak_alert,Is cholera spreading in Bihar villages?
+outbreak_alert,Any new COVID-19 cases in Odisha?
+outbreak_alert,Is there a chikungunya outbreak in Mumbai?
+outbreak_alert,How many hepatitis A cases in Chennai?
+outbreak_alert,Are measles outbreaks reported in UP?
+outbreak_alert,Is there any bird flu outbreak in Punjab?
+outbreak_alert,How many tuberculosis cases in Bihar now?
+outbreak_alert,Is there outbreak of typhoid in Rajasthan?
+outbreak_alert,Any Zika virus outbreak in Kerala?
+outbreak_alert,Is hepatitis E spreading in Odisha?
+outbreak_alert,What is the outbreak status of kala-azar in Jharkhand?
+outbreak_alert,Is there a COVID outbreak in Delhi NCR?
+outbreak_alert,Are Japanese encephalitis cases reported in UP?
+outbreak_alert,Is avian influenza outbreak in Gujarat?
+outbreak_alert,Any outbreak of diarrhea in Mumbai slums?
+outbreak_alert,Are there chikungunya cases in Odisha?
+outbreak_alert,What is the status of polio cases in India?
+outbreak_alert,How many malaria cases in rural Bengal this year?
+outbreak_alert,Is cholera outbreak reported in Kolkata?
+outbreak_alert,Are there rabies cases in Delhi?
+outbreak_alert,What is the outbreak number for Nipah virus in Kerala?
+outbreak_alert,Is there swine flu outbreak in Maharashtra?
+outbreak_alert,Any outbreak of dengue in Assam?
+outbreak_alert,Is hepatitis A outbreak spreading in Chennai?
+outbreak_alert,Are there leptospirosis cases in Mumbai?
+outbreak_alert,Is measles outbreak happening in Delhi schools?
+outbreak_alert,Is cholera outbreak going on in West Bengal?
+outbreak_alert,Are Zika virus cases reported in Gujarat?
+outbreak_alert,How many COVID cases today in Bangalore?
+outbreak_alert,Any outbreak of Japanese encephalitis in Assam?
+outbreak_alert,Is chikungunya spreading in Bihar?
+outbreak_alert,Are hepatitis B cases increasing in Punjab?
+outbreak_alert,Is there outbreak of tuberculosis in Bihar?
+outbreak_alert,Is cholera outbreak in Odisha villages?
+outbreak_alert,Any swine flu outbreak in Rajasthan?
+outbreak_alert,What is dengue case count in Delhi today?
+outbreak_alert,Is typhoid outbreak reported in UP?
+outbreak_alert,Any cholera outbreak in Chennai?
+outbreak_alert,How many rabies cases this month?
+outbreak_alert,Are there kala-azar outbreaks in rural Odisha?
+outbreak_alert,Is COVID-19 outbreak in Assam?
+outbreak_alert,Any outbreak of hepatitis in Bihar?
+outbreak_alert,Are there cases of avian influenza in Punjab?
+outbreak_alert,How many dengue cases reported in Mumbai?
+outbreak_alert,Is there a malaria outbreak in West Bengal?
+outbreak_alert,What is current swine flu situation in Delhi?
+outbreak_alert,Are measles cases rising in Uttar Pradesh?
+outbreak_alert,Is cholera reported in rural Bihar?
+outbreak_alert,Any chikungunya outbreak in Kolkata?
+outbreak_alert,How many hepatitis B cases in Chennai?
+outbreak_alert,Is there a typhoid outbreak in Rajasthan villages?
+outbreak_alert,Any Japanese encephalitis cases in Assam this year?
+outbreak_alert,Are Zika virus cases increasing in Kerala?
+outbreak_alert,Is Kala-azar spreading in Jharkhand villages?
+outbreak_alert,What is the COVID-19 outbreak status in Delhi schools?
+outbreak_alert,Are there malaria cases in Odisha this month?
+outbreak_alert,Is there bird flu outbreak in Gujarat poultry farms?
+outbreak_alert,Any cholera cases reported in Mumbai slums?
+outbreak_alert,How many chikungunya cases in Delhi this month?
+outbreak_alert,Is there rabies outbreak in rural Bengal?
+outbreak_alert,Are dengue cases rising in Kerala?
+outbreak_alert,What is the current status of typhoid outbreak in UP?
+outbreak_alert,Any measles cases in Delhi hospitals?
+outbreak_alert,Is Japanese encephalitis spreading in Bihar villages?
+outbreak_alert,Are there Zika virus outbreaks in Kerala schools?
+outbreak_alert,How many COVID-19 cases reported in Maharashtra today?
+outbreak_alert,Any avian influenza outbreak in Punjab this month?
+outbreak_alert,Is there malaria outbreak in rural Jharkhand?
+outbreak_alert,Are hepatitis A cases increasing in Chennai?
+outbreak_alert,Is cholera spreading in Kolkata slums?
+outbreak_alert,Any rabies cases in Delhi hospitals?
+outbreak_alert,What is dengue outbreak count in Mumbai?
+outbreak_alert,Are swine flu cases rising in Rajasthan this month?
+outbreak_alert,Is there measles outbreak in UP villages?
+outbreak_alert,Any typhoid cases in Bihar this week?
+outbreak_alert,Are chikungunya cases reported in Odisha towns?
+outbreak_alert,How many malaria cases in West Bengal this month?
+outbreak_alert,Is Japanese encephalitis outbreak in Assam schools?
+outbreak_alert,Are Zika virus cases reported in Kerala hospitals?
+outbreak_alert,What is current Kala-azar case count in Jharkhand?
+outbreak_alert,Any COVID-19 outbreak in Delhi NCR offices?
+outbreak_alert,Is cholera spreading in rural Odisha this month?
+outbreak_alert,How many dengue cases reported in Delhi hospitals?
+outbreak_alert,Are swine flu cases increasing in Maharashtra villages?
+outbreak_alert,Is malaria outbreak happening in Odisha slums?
+outbreak_alert,Any measles outbreak reported in UP schools?
+outbreak_alert,Are chikungunya cases rising in Bihar towns?
+outbreak_alert,What is typhoid outbreak status in Rajasthan?
+outbreak_alert,Is Japanese encephalitis spreading in Assam villages?
+outbreak_alert,Any Zika virus cases in Kerala slums?
+outbreak_alert,How many COVID-19 cases in Bangalore hospitals?
+outbreak_alert,Are avian influenza cases increasing in Punjab farms?
+outbreak_alert,Is cholera outbreak reported in Kolkata villages?
+outbreak_alert,Any dengue cases in Mumbai hospitals this week?
+outbreak_alert,Are malaria cases rising in West Bengal villages?
+outbreak_alert,What is current rabies outbreak status in Delhi?
+outbreak_alert,Is swine flu spreading in Rajasthan towns?
+outbreak_alert,Are measles cases reported in Delhi schools?
+outbreak_alert,Any typhoid outbreak in Bihar villages?
+outbreak_alert,How many chikungunya cases in Odisha hospitals?
+outbreak_alert,Is Japanese encephalitis outbreak in Assam hospitals?
+outbreak_alert,Are Zika virus cases increasing in Kerala villages?
+outbreak_alert,What is COVID-19 case count in Maharashtra today?
+outbreak_alert,Any bird flu outbreak in Gujarat poultry farms?
+outbreak_alert,Are cholera cases reported in Mumbai slums?
+outbreak_alert,How many dengue cases in Delhi slums this month?
+outbreak_alert,Is malaria spreading in Odisha villages?
+outbreak_alert,Any measles cases in UP hospitals?
+outbreak_alert,Are chikungunya outbreaks reported in Bihar villages?
+outbreak_alert,What is current typhoid situation in Rajasthan?
+outbreak_alert,Is Japanese encephalitis spreading in Assam towns?
+outbreak_alert,Any Zika virus cases in Kerala hospitals?
+outbreak_alert,How many COVID-19 cases today in Delhi hospitals?
+outbreak_alert,Are avian influenza cases rising in Punjab poultry farms?
+fallback,Play a song for me
+fallback,Can you tell me a joke?
+fallback,What is the weather in Mumbai today?
+fallback,Who is the Prime Minister of India?
+fallback,Please tell me about cricket scores
+fallback,Can you recommend a Bollywood movie?
+fallback,Show me latest news in Delhi
+fallback,What is the capital of Odisha?
+fallback,Can you solve a maths problem?
+fallback,Play devotional song
+fallback,Who won yesterday's cricket match?
+fallback,What time is it now?
+fallback,Can you give me directions to railway station?
+fallback,What is 25 plus 36?
+fallback,Sing me a bhajan
+fallback,What is the petrol price in Delhi?
+fallback,Show me sunrise time in Kolkata
+fallback,Please recommend a good novel
+fallback,Who is the best hockey player?
+fallback,Tell me about movie releases
+fallback,Can you give me IPL results?
+fallback,What is the election result in Bihar?
+fallback,What is my horoscope today?
+fallback,Give me stock market update
+fallback,Play Bollywood gossip
+fallback,Tell me Panchatantra story
+fallback,What is the population of India?
+fallback,Show me temple timings
+fallback,Please book a ticket
+fallback,Can you set an alarm?
+fallback,What is weather forecast for tomorrow?
+fallback,Please calculate 42 times 13
+fallback,Can you translate Hindi to English?
+fallback,Give me nearby restaurants
+fallback,What is trending on Twitter?
+fallback,Show me today's gold price
+fallback,Please tell me latest sports news
+fallback,Recommend me a good mobile phone
+fallback,What is the nearest hospital?
+fallback,Who is the president of USA?
+fallback,Can you show me tourist places?
+fallback,What is the score of India vs Australia?
+fallback,How tall is Mount Everest?
+fallback,What is the meaning of life?
+fallback,Can you play a game?
+fallback,Show me movie trailers
+fallback,Please book a cab
+fallback,Can you give me a random fact?
+fallback,What is the currency rate of USD in India?
+fallback,Tell me a fun fact about animals
+fallback,Can you suggest a restaurant near me?
+fallback,What is the latest news on technology?
+fallback,Show me cricket highlights from yesterday
+fallback,Play relaxing music
+fallback,What is the temperature in Kolkata now?
+fallback,Can you recommend a motivational quote?
+fallback,Show me horoscope for today in India
+fallback,What is the nearest cinema hall?
+fallback,Give me the latest news headlines
+fallback,Who is the CEO of Google?
+fallback,Can you recommend a podcast?
+fallback,What is the sunrise time in Delhi today?
+fallback,Show me IPL cricket schedule
+fallback,Please calculate 88 times 17
+fallback,Can you suggest a healthy recipe?
+fallback,What is the current gold rate in Mumbai?
+fallback,Who is the captain of Indian cricket team?
+fallback,Can you give me a fun quiz question?
+fallback,What is the latest technology news today?
+fallback,Show me the score of IPL match
+fallback,Please tell me the population of Bangalore
+fallback,What is the price of petrol in Chennai today?
+fallback,Show me temple pooja timings in Varanasi
+fallback,Can you set a reminder for 7 PM?
+fallback,What is the current exchange rate of Euro?
+fallback,Who is the Prime Minister of UK?
+fallback,Can you show me tourist attractions in India?
+fallback,What is the score of India vs Pakistan cricket match?
+fallback,Tell me an interesting fact about space
+fallback,Play relaxing classical music
+fallback,Show me sunrise and sunset times in Mumbai
+fallback,What is the weather forecast for Kolkata tomorrow?
+fallback,Can you recommend a good movie for family?
+fallback,Who won the last IPL match?
+fallback,Please tell me the stock price of Reliance today
+fallback,Can you translate English to Hindi?
+fallback,Give me latest Bollywood gossip
+fallback,What is the nearest railway station?
+fallback,Show me news about Indian politics
+fallback,Can you suggest a motivational story?
+fallback,What is the current temperature in Delhi?
+fallback,Play some instrumental music
+fallback,Show me cricket scores of India vs Australia
+fallback,What is the exchange rate of USD to INR?
+fallback,Can you recommend a good book to read?
+fallback,Who is the President of India?
+fallback,Show me latest weather updates in India
+fallback,Please calculate 56 times 29
+fallback,Can you give me famous quotes in English?
+fallback,What is the current gold price in India?
+fallback,Tell me a story from Indian mythology
+fallback,Show me latest IPL cricket news
+fallback,Can you play a trending song?
+fallback,What is the nearest hospital to my location?
+fallback,Give me weather update for Mumbai today
+fallback,Can you suggest a healthy Indian recipe?
+fallback,What is the score of cricket match today?
+fallback,Show me latest news about finance in India
+fallback,Play devotional bhajan for me
